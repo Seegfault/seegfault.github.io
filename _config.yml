@@ -3,10 +3,10 @@ lang: en
 timezone: Africa/Casablanca
 
 title: Seegfault
-tagline: Binary exploitation, reversing, and breaking low-level things
+tagline: "Binary Exploitation | C, x86-64 Assembly, Linux Internals."
 description: >-
-  Notes and writeups about binary exploitation, reverse engineering,
-  C/C++, assembly and systems programming.
+  Notes and writeups about binary exploitation, reverse engineering
+  and Linux internals.
 url: "https://seegfault.github.io"
 
 github:
@@ -21,7 +21,8 @@ social:
   fediverse_handle:
   links:
     - https://github.com/Seegfault
-    - https://www.youtube.com/@Zero2Segfault
+    - https://www.youtube.com/@s_egfault
+    - https://www.linkedin.com/in/soulaimane-fadl-0a4247289
 
 webmaster_verifications:
   google:
@@ -52,7 +53,7 @@ pageviews:
 
 theme_mode: dark
 cdn:
-avatar: https://github.com/Seegfault.png
+avatar: "https://github.com/Seegfault.png?v=2"
 social_preview_image:
 toc: true
 
